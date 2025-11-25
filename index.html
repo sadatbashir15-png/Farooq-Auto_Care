@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Prime Auto Care — Car Service</title>
+  <meta name="description" content="Professional car servicing, repairs, detailing and diagnostics. Book online or call/WhatsApp.">
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root{
+      --accent:#d32f2f; /* change to client's brand color */
+      --dark:#111;
+    }
+    body{font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+    .hero{
+      background: linear-gradient(90deg, rgba(17,17,17,0.6), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1542362567-b07e54358753?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=') center/cover no-repeat;
+      color:#fff;
+      padding:80px 0;
+    }
+    .service-card { border: 0; }
+    .badge-accent{ background:var(--accent); color:#fff; padding:.4rem .6rem; border-radius:.4rem;}
+    .cta-btn{ background:var(--accent); border:0; color:#fff; }
+    footer{ background:#0b0b0b; color:#ddd; padding:24px 0;}
+    .whatsapp-fab{
+      position:fixed; right:18px; bottom:18px; z-index:1200; border-radius:50%;
+      width:56px; height:56px; display:flex; align-items:center; justify-content:center;
+      box-shadow:0 6px 18px rgba(0,0,0,.25); background:#25D366; color:#fff;
+      text-decoration:none;
+    }
+    @media (max-width:576px){ .hero{padding:48px 0;} }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">LOGO TEXT</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div id="navmenu" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <a href="tel:+1234567890" class="btn btn-outline-light">Call: +1 234 567 890</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-7">
+        <h1 class="display-5 fw-bold">Reliable Car Service & Repair</h1>
+        <p class="lead">Fast, honest and professional auto service — diagnostics, maintenance, detailing and full repairs. Book an appointment or call/WhatsApp now.</p>
+        <div class="d-flex gap-2">
+          <a class="btn cta-btn btn-lg" href="#book" role="button">Book Appointment</a>
+          <a class="btn btn-outline-light btn-lg" href="tel:+1234567890">Call Now</a>
+        </div>
+        <div class="mt-3">
+          <small class="text-white-50">Open: Mon–Sat 8:00–18:00 • Walk-ins welcome</small>
+        </div>
+      </div>
+      <div class="col-lg-5 text-center d-none d-lg-block">
+        <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&s=" alt="car service" class="img-fluid rounded shadow-lg" />
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- SERVICES -->
+<section id="services" class="py-5">
+  <div class="container">
+    <div class="text-center mb-4">
+      <span class="badge-accent">Services</span>
+      <h2 class="mt-3">What We Provide</h2>
+      <p class="text-muted">Comprehensive vehicle care by certified technicians.</p>
+    </div>
+
+    <div class="row g-3">
+      <!-- service 1 -->
+      <div class="col-md-4">
+        <div class="card service-card shadow-sm p-3 h-100">
+          <div class="card-body">
+            <h5 class="card-title">Full Service & Inspection</h5>
+            <p class="card-text small text-muted">Complete vehicle check, fluid top-up, filters, belts, and safety inspection.</p>
+            <p class="mb-0"><strong>From $49</strong></p>
+          </div>
+        </div>
+      </div>
+      <!-- service 2 -->
+      <div class="col-md-4">
+        <div class="card service-card shadow-sm p-3 h-100">
+          <div class="card-body">
+            <h5 class="card-title">Oil Change</h5>
+            <p class="card-text small text-muted">High-quality oils, fast service, includes filter change.</p>
+            <p class="mb-0"><strong>From $29</strong></p>
+          </div>
+        </div>
+      </div>
+      <!-- service 3 -->
+      <div class="col-md-4">
+        <div class="card service-card shadow-sm p-3 h-100">
+          <div class="card-body">
+            <h5 class="card-title">Brake & Suspension</h5>
+            <p class="card-text small text-muted">Brake pads, rotors, suspension checks and repairs.</p>
+            <p class="mb-0"><strong>Inspection from $35</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- more services -->
+      <div class="col-md-4">
+        <div class="card service-card shadow-sm p-3 h-100">
+          <div class="card-body">
+            <h5 class="card-title">Engine Diagnostics</h5>
+            <p class="card-text small text-muted">Computer diagnostics, fault codes, and repair recommendations.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card service-card shadow-sm p-3 h-100">
+          <div class="card-body">
+            <h5 class="card-title">Detailing & Wash</h5>
+            <p class="card-text small text-muted">Interior & exterior detailing, polishing and ceramic coating options.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card service-card shadow-sm p-3 h-100">
+          <div class="card-body">
+            <h5 class="card-title">Battery & Tyres</h5>
+            <p class="card-text small text-muted">Battery replacement, wheel alignment, tyre changes and balancing.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-4">
+      <h2>Gallery</h2>
+      <p class="text-muted">Before & after, workshop and team photos.</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-sm-6 col-md-4">
+        <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=" class="img-fluid rounded" alt="gallery 1">
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=" class="img-fluid rounded" alt="gallery 2">
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <img src="https://images.unsplash.com/photo-1511452885606-5c2c5f63f609?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=" class="img-fluid rounded" alt="gallery 3">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-5">
+  <div class="container">
+    <div class="row align-items-center gy-4">
+      <div class="col-md-6">
+        <h2>About Prime Auto Care</h2>
+        <p class="text-muted">We are a locally-owned auto repair shop with 15+ years of experience. Our technicians are ASE-certified and we use industry-standard parts and tools. Our mission is to provide honest, reliable service and transparent pricing.</p>
+        <ul class="list-unstyled">
+          <li>✔ Certified Technicians</li>
+          <li>✔ Warranty on Repairs</li>
+          <li>✔ Free Safety Inspection</li>
+        </ul>
+      </div>
+      <div class="col-md-6 text-center">
+        <img src="https://images.unsplash.com/photo-1519643381401-22c77e60520e?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&s=" alt="team" class="img-fluid rounded shadow" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING / CONTACT -->
+<section id="contact" class="py-5 bg-light">
+  <div class="container">
+    <div class="row gy-4">
+      <div class="col-lg-6">
+        <h3 id="book">Book an Appointment</h3>
+        <p class="text-muted">Fill the form and we'll contact you to confirm the slot, or use WhatsApp for instant booking.</p>
+
+        <!-- FORM: replace action with your Formspree or backend endpoint -->
+        <form id="bookingForm" action="https://formspree.io/f/your-id" method="POST" class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label">Full name</label>
+            <input name="name" required class="form-control" placeholder="Jane Doe">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Phone</label>
+            <input name="phone" required class="form-control" placeholder="+1 234 567 890">
+          </div>
+          <div class="col-12">
+            <label class="form-label">Car model</label>
+            <input name="car" class="form-control" placeholder="Toyota Corolla 2016">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Service</label>
+            <select name="service" class="form-select">
+              <option>Full Service & Inspection</option>
+              <option>Oil Change</option>
+              <option>Diagnostics</option>
+              <option>Detailing</option>
+            </select>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Preferred date</label>
+            <input name="date" type="date" class="form-control">
+          </div>
+          <div class="col-12">
+            <label class="form-label">Additional details</label>
+            <textarea name="message" class="form-control" rows="3" placeholder="Any notes..."></textarea>
+          </div>
+          <div class="col-12">
+            <button class="btn cta-btn">Request Booking</button>
+            <small class="text-muted ms-3">Or <a href="#" id="wa-link">message on WhatsApp</a></small>
+          </div>
+        </form>
+
+        <hr class="my-4">
+
+        <h5>Contact</h5>
+        <p class="mb-1"><strong>Phone:</strong> <a href="tel:+1234567890">+1 234 567 890</a></p>
+        <p class="mb-1"><strong>Email:</strong> <a href="mailto:hello@primeautocare.example">hello@primeautocare.example</a></p>
+        <p><strong>Address:</strong> 123 Main St, City, Country</p>
+      </div>
+
+      <div class="col-lg-6">
+        <h5>Find us</h5>
+        <!-- replace src with Google Maps embed for client's location -->
+        <div class="ratio ratio-16x9 rounded shadow-sm">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!..." style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container text-center">
+    <div class="row align-items-center">
+      <div class="col-md-6 text-md-start">
+        <p class="mb-0">&copy; <span id="year"></span> Prime Auto Care — All rights reserved</p>
+      </div>
+      <div class="col-md-6 text-md-end">
+        <small>Follow us: <a href="#" class="text-decoration-none">Facebook</a> • <a href="#" class="text-decoration-none">Instagram</a></small>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp floating button -->
+<a id="wa-fab" class="whatsapp-fab" href="#" target="_blank" aria-label="WhatsApp">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M20.52 3.48A11.92 11.92 0 0 0 12.01.5C6.18.5 1.51 5.17 1.51 11c0 1.93.52 3.78 1.52 5.43L.5 23.5l6.25-2.02A11.47 11.47 0 0 0 12.01 22C17.84 22 22.51 17.33 22.51 11.5c0-1.99-.54-3.85-1.99-5.99z" fill="#fff" opacity=".08"/>
+    <path d="M17.58 14.41c-.28-.14-1.66-.82-1.92-.91-.26-.09-.45-.14-.64.14-.2.28-.78.91-.96 1.1-.17.18-.35.21-.64.07-.28-.14-1.18-.43-2.25-1.39-.83-.74-1.39-1.65-1.55-1.92-.16-.28-.02-.43.12-.57.12-.12.28-.3.42-.45.14-.16.19-.28.28-.46.09-.18.04-.35-.02-.49-.06-.14-.64-1.55-.88-2.12-.23-.55-.47-.48-.64-.49l-.55-.01c-.18 0-.46.07-.7.34-.24.27-.91.89-.91 2.17 0 1.28.93 2.52 1.06 2.7.12.18 1.84 2.88 4.47 3.95 3.12 1.23 3.12.82 3.68.77.57-.05 1.66-.68 1.9-1.33.24-.65.24-1.2.17-1.33-.07-.12-.26-.18-.54-.32z" fill="#fff"/>
+  </svg>
+</a>
+
+<!-- Bootstrap & small script -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // set current year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // WhatsApp link - edit phone and default message
+  const phone = '+1234567890'; // change to client's WhatsApp number in international format
+  const defaultMsg = encodeURIComponent('Hello, I would like to book a service for my car.');
+  document.getElementById('wa-fab').href = `https://wa.me/${phone.replace(/\\D/g,'')}?text=${defaultMsg}`;
+  document.getElementById('wa-link').href = document.getElementById('wa-fab').href;
+
+  // Example: intercept form to show success message (client can replace with real action)
+  const form = document.getElementById('bookingForm');
+  form.addEventListener('submit', function(e){
+    // if using Formspree or backend, remove this handler
+    if (form.action.includes('formspree.io')) {
+      // allow default submit
+      return;
+    }
+    e.preventDefault();
+    alert('Booking request sent — we will contact you shortly!');
+    form.reset();
+  });
+</script>
+</body>
+</html>
